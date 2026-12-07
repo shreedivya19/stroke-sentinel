@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: stroke-sentinel
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: STORAGE_BACKEND
+        value: sqlite
+      - key: WHISPER_MODEL
+        value: tiny
+      - key: MAX_AUDIO_MB
+        value: "8"

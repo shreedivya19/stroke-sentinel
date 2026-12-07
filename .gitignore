@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Mac
+.DS_Store
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Model checkpoints
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+
+# Temporary files
+*.log
+tmp/
+temp/.venv/
+__pycache__/
+.pytest_cache/
+.env
+data/*.db
+checkpoints/
+*.pyc
