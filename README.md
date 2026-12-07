@@ -1,5 +1,20 @@
 # Stroke Sentinel
 
+Stroke Sentinel
+
+AI-Based Early Stroke Risk Detection Using Face and Speech Patterns
+
+🌐 Live Demo: https://stroke-sentinel.onrender.com
+
+💻 Source Code: Available in this repository.
+
+Project Overview
+
+Stroke Sentinel is an AI-assisted experimental screening prototype that explores facial asymmetry, speech patterns and word recall through longitudinal personal baseline monitoring.
+
+It combines computer vision, speech processing and machine learning techniques to investigate changes in individual facial and speech characteristics over time.
+
+Note: This is a research prototype, not a clinically validated stroke detection or prediction system.
 **Stroke Sentinel: AI-Based Early Stroke Risk Detection Using Face and Speech Patterns** is an open educational prototype for collecting repeatable face, speech and word-recall check-ins and comparing features with a personal history. It is **not a medical device, stroke detector, TIA detector, or validated pre-stroke predictor**. The numeric score is a deviation heuristic, not a probability of stroke. It must not be used to reassure someone that they are safe.
 
 > **Emergency rule:** Sudden face drooping, arm weakness, slurred/difficult speech, sudden vision loss, severe dizziness, confusion or other sudden neurological symptoms require emergency assessment. Stop using the app and call your local emergency number immediately (112 in India). Do not wait for a check-in or an app result.
